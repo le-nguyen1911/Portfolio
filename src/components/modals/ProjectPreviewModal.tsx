@@ -1,6 +1,6 @@
 import React from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, X } from "lucide-react";
+import { ArrowUpRight, Github, X } from "lucide-react";
 import { ProjectItem } from "../../types/portfolio";
 
 interface ProjectPreviewModalProps {
@@ -49,9 +49,50 @@ export const ProjectPreviewModal: React.FC<ProjectPreviewModalProps> = ({
               {project.title}
             </h3>
 
-            <p className="text-sm sm:text-base text-[#D7E2EA]/80 font-light leading-relaxed mt-3 mb-6 max-w-2xl">
-              {project.summary}
-            </p>
+            {/* Project Description & Highlights */}
+            <div className="mt-4 mb-6 space-y-3">
+              <div>
+                <h4 className="text-[11px] uppercase tracking-widest text-[#D7E2EA]/50 font-semibold mb-1.5">
+                  Project Overview
+                </h4>
+                <p className="text-sm sm:text-base text-[#D7E2EA]/85 font-light leading-relaxed max-w-2xl">
+                  {project.summary}
+                </p>
+              </div>
+
+              {project.highlights && project.highlights.length > 0 && (
+                <ul className="space-y-1.5 pt-1">
+                  {project.highlights.map((item, idx) => (
+                    <li
+                      key={idx}
+                      className="flex items-start gap-2.5 text-xs sm:text-sm text-[#D7E2EA]/75 font-light leading-relaxed"
+                    >
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D7E2EA]/60" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+
+            {/* Tech Stack */}
+            {project.techStack && project.techStack.length > 0 && (
+              <div className="mb-6">
+                <h4 className="text-[11px] uppercase tracking-widest text-[#D7E2EA]/50 font-semibold mb-2.5">
+                  Tech Stack
+                </h4>
+                <div className="flex flex-wrap gap-2">
+                  {project.techStack.map((tech) => (
+                    <span
+                      key={tech}
+                      className="rounded-full border border-[#D7E2EA]/25 bg-[#D7E2EA]/5 px-3.5 py-1.5 text-xs font-medium tracking-wide text-[#D7E2EA]"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
               <img
@@ -73,7 +114,18 @@ export const ProjectPreviewModal: React.FC<ProjectPreviewModalProps> = ({
               </div>
             </div>
 
-            <div className="flex justify-end">
+            <div className="flex flex-wrap items-center justify-end gap-3">
+              {project.githubUrl && (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border-2 border-[#D7E2EA]/60 px-6 py-3 text-xs sm:text-sm font-medium uppercase tracking-widest text-[#D7E2EA] hover:bg-[#D7E2EA] hover:text-[#0C0C0C] hover:border-[#D7E2EA] transition-colors"
+                >
+                  <Github className="w-4 h-4" />
+                  GitHub Repo
+                </a>
+              )}
               <a
                 href={project.liveUrl}
                 target="_blank"

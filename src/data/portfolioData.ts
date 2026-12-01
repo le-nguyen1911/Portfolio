@@ -2,27 +2,27 @@ import { ProjectItem, ServiceItem } from "../types/portfolio";
 
 export const MARQUEE_IMAGES: string[] = [
   // Thay bằng ảnh chụp màn hình dashboard, API docs (Swagger), architecture diagram hoặc UI sản phẩm của bạn
-  "https://motionsites.ai/assets/hero-codenest-preview-Cgppc2qV.gif",
-  "https://motionsites.ai/assets/hero-transform-data-preview-Cx5OU29N.gif",
-  "https://motionsites.ai/assets/hero-stellar-ai-v2-preview-DjvxjG3C.gif",
-  "https://motionsites.ai/assets/hero-orbit-web3-preview-BXt4OttD.gif",
-  "https://motionsites.ai/assets/hero-nexora-preview-cx5HmUgo.gif",
-  "https://motionsites.ai/assets/hero-designpro-preview-D8c5_een.gif",
-  "https://motionsites.ai/assets/hero-xportfolio-preview-D4A8maiC.gif",
-  "https://motionsites.ai/assets/hero-wealth-preview-B70idl_u.gif",
-  "https://motionsites.ai/assets/hero-luminex-preview-CxOP7ce6.gif",
-  "https://motionsites.ai/assets/hero-celestia-preview-0yO3jXO8.gif",
-  "https://motionsites.ai/assets/hero-space-voyage-preview-eECLH3Yc.gif",
-  "https://motionsites.ai/assets/hero-vex-ventures-preview-BczMFIiw.gif",
-  "https://motionsites.ai/assets/hero-asme-preview-B_nGDnTP.gif",
-  "https://motionsites.ai/assets/hero-vitara-preview-Cjz2QYyU.gif",
-  "https://motionsites.ai/assets/hero-terra-preview-BFjrCr7T.gif",
-  "https://motionsites.ai/assets/hero-skyelite-preview-DHaZIgUv.gif",
-  "https://motionsites.ai/assets/hero-aethera-preview-DknSlcTa.gif",
-  "https://motionsites.ai/assets/hero-stellar-ai-preview-D3HL6bw1.gif",
-  "https://motionsites.ai/assets/hero-evr-ventures-preview-DZxeVFEX.gif",
-  "https://motionsites.ai/assets/hero-planet-orbit-preview-DWAP8Z1P.gif",
-  "https://motionsites.ai/assets/hero-new-era-preview-CocuDUm9.gif",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796118917/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_164956.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796118917/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_165025.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796118919/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_165139.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796118918/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_165036.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796118918/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_165030.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796118921/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_165058.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120344/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171538.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120344/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171745.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120547/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_172154.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120062/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171246.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120547/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_172154.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120547/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_172154.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120065/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171316.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120344/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171623.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120066/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171308.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120065/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171316.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120345/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171757.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120062/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171252.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120344/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171730.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120344/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171553.png",
+  "https://res.cloudinary.com/cazfzek5/image/upload/v1796120344/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171730.png",
 ];
 
 export const SERVICES_DATA: ServiceItem[] = [
@@ -64,41 +64,77 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: "Enterprise ERP System",
     category: "Personal",
     col1Top:
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055344_5eff02e0-87a5-41ce-b64f-eb08da8f33db.png&w=1280&q=85",
+      "https://res.cloudinary.com/cazfzek5/image/upload/v1796118919/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_165139.png",
     col1Bottom:
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055431_11d841fd-8b41-46a5-82e4-b04f2407a7d8.png&w=1280&q=85",
+      "https://res.cloudinary.com/cazfzek5/image/upload/v1796124553/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_182854.png",
     col2Tall:
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055451_e317bf2d-28d4-48cc-86b0-6f72f25b6327.png&w=1280&q=85",
-    liveUrl: "https://github.com/your-username/erp-system",
+      "https://res.cloudinary.com/cazfzek5/image/upload/v1796124554/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_182833.png",
+    liveUrl: "https://erp-system-zeta-lime.vercel.app",
+    githubUrl: "https://github.com/le-nguyen1911/ERP_SYSTEM",
+    techStack: [
+      "Java",
+      "Spring Boot 3",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+    ],
     summary:
-      "Modular monolith ERP covering Purchase, Sales, Inventory, and Audit Logging built with Spring Boot 3, React, PostgreSQL, and Redis — cutting API latency from 800ms to 36ms.",
+      "A modular monolith ERP platform designed to centralize core business operations—including Purchasing, Sales, Inventory, and Audit Logging—with strict transactional integrity and high-throughput caching.",
+    highlights: [
+      "Reduced P95 API response latency from 800ms to 36ms using Redis read-through caching and query optimization.",
+      "Implemented domain-isolated modules for Purchase Orders, Sales Invoices, and real-time Stock Movements.",
+      "Built comprehensive Audit Logging and Role-Based Access Control (RBAC) for enterprise compliance.",
+    ],
   },
   {
     number: "02",
-    title: "Document Management",
+    title: "Coffee Shop",
     category: "Client",
     col1Top:
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055654_911201c5-36d9-4bc6-bac7-331adfce159f.png&w=1280&q=85",
+      "https://res.cloudinary.com/cazfzek5/image/upload/v1796120344/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171538.png",
     col1Bottom:
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055723_5ceda0b8-d9c2-4665-b2e3-83ba19ba76d1.png&w=1280&q=85",
+      "https://res.cloudinary.com/cazfzek5/image/upload/v1796120547/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_172154.png",
     col2Tall:
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055753_adc5dcbd-a8e6-49c0-b43a-9b030d835cea.png&w=1280&q=85",
+      "https://res.cloudinary.com/cazfzek5/image/upload/v1796120344/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171553.png",
     liveUrl: "https://github.com/your-username/dms-platform",
+    githubUrl: "https://github.com/le-nguyen1911/FullStack_green_academy",
+    techStack: ["JavaScript", "React", "RESTful API", "Mysql", "JWT", "RBAC"],
     summary:
-      "Enterprise document workflow and role-based permission platform engineered with RESTful APIs, optimized SQL indexing, and automated approval pipelines.",
+      "An enterprise document workflow and collaboration platform enabling teams to upload, version, search, and route sensitive files through multi-stage approval pipelines.",
+    highlights: [
+      "Engineered fine-grained Role-Based Access Control (RBAC) and JWT authentication for secure document sharing.",
+      "Optimized SQL indexing and full-text search to retrieve large document archives quickly.",
+      "Automated multi-step approval workflows with status tracking and activity history.",
+    ],
   },
   {
     number: "03",
     title: "Cinema Booking App",
     category: "Personal",
     col1Top:
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055759_963cfb0b-4bd1-4b0f-9d0a-09bd6cf95b2f.png&w=1280&q=85",
+      "https://res.cloudinary.com/cazfzek5/image/upload/v1796118917/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_165025.png",
     col1Bottom:
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_060108_438f781a-9846-4dcc-89ab-c4e6cb830f5b.png&w=1280&q=85",
+      "https://res.cloudinary.com/cazfzek5/image/upload/v1796118918/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_165030.png",
     col2Tall:
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055818_9d062121-ad7e-46b9-999a-1a6a692ef1ee.png&w=1280&q=85",
-    liveUrl: "https://github.com/your-username/cinema-booking",
+      "https://res.cloudinary.com/cazfzek5/image/upload/v1796118918/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_165036.png",
+    liveUrl: "https://touch-cinema.vercel.app/",
+    githubUrl: "https://github.com/le-nguyen1911/TouchCinema",
+    techStack: [
+      "React",
+      "Redux Toolkit",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Tailwind CSS",
+    ],
     summary:
-      "Full-stack movie ticket reservation system with real-time seat selection, Redux Toolkit state management, Node.js backend, and MongoDB.",
+      "A full-stack movie ticket reservation web application allowing users to browse showtimes, pick seats interactively, and complete bookings seamlessly.",
+    highlights: [
+      "Built an interactive real-time seat map with instant availability updates and reservation locking.",
+      "Managed complex booking flow, cart state, and user sessions cleanly with Redux Toolkit.",
+      "Designed RESTful backend endpoints in Node.js & MongoDB for showtimes, theaters, and booking history.",
+    ],
   },
 ];

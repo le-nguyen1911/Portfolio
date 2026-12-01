@@ -15,4 +15,5 @@ export interface ProjectItem {
   githubUrl?: string;
   techStack?: string[];
   summary: string;
+  highlights?: string[];
 }

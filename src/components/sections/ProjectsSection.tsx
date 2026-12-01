@@ -1,5 +1,6 @@
 import React, { useRef } from "react";
 import { motion, MotionValue, useScroll, useTransform } from "framer-motion";
+import { Github } from "lucide-react";
 import { PROJECTS_DATA } from "../../data/portfolioData";
 import { ProjectItem } from "../../types/portfolio";
 import { FadeIn } from "../ui/FadeIn";
@@ -56,7 +57,19 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
             </div>
           </div>
 
-          <div className="self-start md:self-center">
+          <div className="self-start md:self-center flex flex-wrap items-center gap-3">
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`View ${project.title} on GitHub`}
+                className="inline-flex items-center gap-2.5 rounded-full border-2 border-[#D7E2EA]/60 text-[#D7E2EA] font-medium uppercase tracking-widest px-6 py-3 sm:px-8 sm:py-3.5 text-sm sm:text-base transition-colors duration-200 hover:bg-[#D7E2EA] hover:text-[#0C0C0C] hover:border-[#D7E2EA] whitespace-nowrap"
+              >
+                <Github className="w-4 h-4 sm:w-5 sm:h-5" />
+                GitHub
+              </a>
+            )}
             <LiveProjectButton onClick={() => onSelectProject(project)} />
           </div>
         </div>
