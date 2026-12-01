@@ -13,6 +13,7 @@ export interface ProjectItem {
   col2Tall: string;
   liveUrl: string;
   githubUrl?: string;
+  githubFeUrl?: string;
   techStack?: string[];
   summary: string;
   highlights?: string[];

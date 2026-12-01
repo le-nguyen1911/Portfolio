@@ -71,6 +71,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
       "https://res.cloudinary.com/cazfzek5/image/upload/v1796124554/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_182833.png",
     liveUrl: "https://erp-system-zeta-lime.vercel.app",
     githubUrl: "https://github.com/le-nguyen1911/ERP_SYSTEM",
+    githubFeUrl: "https://github.com/le-nguyen1911/ERP_SYSTEM_FRONTEND",
     techStack: [
       "Java",
       "Spring Boot 3",

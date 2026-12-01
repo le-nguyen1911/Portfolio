@@ -126,6 +126,17 @@ export const ProjectPreviewModal: React.FC<ProjectPreviewModalProps> = ({
                   GitHub Repo
                 </a>
               )}
+              {project.githubFeUrl && (
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border-2 border-[#D7E2EA]/60 px-6 py-3 text-xs sm:text-sm font-medium uppercase tracking-widest text-[#D7E2EA] hover:bg-[#D7E2EA] hover:text-[#0C0C0C] hover:border-[#D7E2EA] transition-colors"
+                >
+                  <Github className="w-4 h-4" />
+                  GitHub Repo FE
+                </a>
+              )}
               <a
                 href={project.liveUrl}
                 target="_blank"
