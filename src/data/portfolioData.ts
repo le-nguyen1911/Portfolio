@@ -99,7 +99,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
       "https://res.cloudinary.com/cazfzek5/image/upload/v1796120547/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_172154.png",
     col2Tall:
       "https://res.cloudinary.com/cazfzek5/image/upload/v1796120344/%E1%BA%A2nh_ch%E1%BB%A5p_m%C3%A0n_h%C3%ACnh_2026-12-01_171553.png",
-    liveUrl: "https://github.com/your-username/dms-platform",
+    liveUrl: "https://full-stack-green-academy.vercel.app",
     githubUrl: "https://github.com/le-nguyen1911/FullStack_green_academy",
     techStack: ["JavaScript", "React", "RESTful API", "Mysql", "JWT", "RBAC"],
     summary:
